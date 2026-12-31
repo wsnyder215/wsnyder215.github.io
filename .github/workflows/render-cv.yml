@@ -15,6 +15,9 @@ permissions:
   contents: write
 jobs:
   rendercv:
+    # The site uses assets/pdf/CV2026.pdf, maintained directly.
+    # Re-enable only when switching back to a RenderCV-generated CV.
+    if: ${{ false }}
     name: RenderCV
     runs-on: ubuntu-latest
     steps:
