@@ -1,9 +1,13 @@
 github_users:
   - wsnyder215
 
-repo_description_lines_max: 2
-
+# Use the full owner/repository name for each public repository.
 github_repos:
-  - seed-viability-survival
-  - Personality-Stability-Experimental-Workflow
-  - wsnyder215.github.io
+  # - wsnyder215/seed-viability-survival  # Restore when publicly available.
+  - wsnyder215/LLM-personality-stability-tool
+  - wsnyder215/LLM-personality-stability-prompts
+  - wsnyder215/LaTeX-PreTeXt
+  - wsnyder215/wsnyder215.github.io
+  - wsnyder215/Personality-Stability-Experimental-Workflow
+
+

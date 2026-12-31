@@ -1,11 +1,3 @@
-- title: Email
-  url: mailto:wyatt.snyder@hope.edu
-  icon: fas fa-envelope
-
-- title: GitHub
-  url: https://github.com/wsnyder215
-  icon: fab fa-github
-
-- title: LinkedIn
-  url: https://www.linkedin.com/in/wyatt-snyder-25b4a8315
-  icon: fab fa-linkedin
+email: wyatt.snyder@hope.edu
+github_username: wsnyder215
+linkedin_username: wyatt-snyder1

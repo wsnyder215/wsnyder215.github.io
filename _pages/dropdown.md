@@ -7,7 +7,7 @@ dropdown: true
 children:
   - title: bookshelf
     permalink: /books/
-  - title: divider
-  - title: blog
-    permalink: /blog/
+  # Restore with the blog page and posts in _config.yml.
+  # - title: blog
+  #   permalink: /blog/
 ---

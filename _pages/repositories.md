@@ -2,7 +2,6 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
 nav: true
 nav_order: 4
 ---
@@ -11,37 +10,20 @@ nav_order: 4
 
 ## GitHub users
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<ul class="list-unstyled">
   {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
+    <li><a href="https://github.com/{{ user }}"><i class="fa-brands fa-github" aria-hidden="true"></i> {{ user }}</a></li>
   {% endfor %}
-</div>
-
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
-
----
-
-{% endfor %}
-{% endif %}
+</ul>
 {% endif %}
 
 {% if site.data.repositories.github_repos %}
 
-## GitHub Repositories
+## GitHub repositories
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<ul class="list-unstyled">
   {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
+    <li class="mb-2"><a href="https://github.com/{{ repo }}"><i class="fa-solid fa-book" aria-hidden="true"></i> {{ repo }}</a></li>
   {% endfor %}
-</div>
+</ul>
 {% endif %}
