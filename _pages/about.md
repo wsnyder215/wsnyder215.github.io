@@ -27,6 +27,6 @@ latest_posts:
 
 I'm a Mathematics and Computer Science double major at Hope College with a focus on high-impact STEM research. Currently, I'm exploring LLM behavioral stability by modeling personality change in AI systems but am open to other AI Safety-adjacent areas.
 
-More generally, I want to aid in the development of safe AI models, whether that be through ensuring CoT transparency, building robust behavioral guardrails, or detecting misaligned actions through anomaly detection or benchmarks. I have experience in modeling and statistical theory, and hope to continue developing my tool repertoire in the upcoming years. 
+More generally, I want to aid in the development of safe AI models, whether that be through ensuring CoT transparency, building robust behavioral guardrails, or detecting misaligned actions through anomaly detection or benchmarks. I have experience in modeling and statistical theory, and hope to continue developing my tool repertoire in the upcoming years.
 
 Outside of my coursework I enjoy reading, playing clarinet, and traversing the midwest on foot or bike. I'm always happy to meet people- feel free to reach out!

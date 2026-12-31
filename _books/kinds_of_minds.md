@@ -8,6 +8,6 @@ tags: consciousness
 date: 2023-12-31
 stars: 3
 status: Finished
---- 
+---
 
 An exploration of consciousness and cognition across different types of minds and systems.
